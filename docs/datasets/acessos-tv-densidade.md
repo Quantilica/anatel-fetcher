@@ -55,7 +55,7 @@ dataset:
 
 ## Origem e coleta
 
-- **Origem:** `https://www.anatel.gov.br/dadosabertos/paineis_de_dados/acessos/acessos_tv_por_assinatura.zip`, um ZIP de 95 MB (94.646.801 bytes) (medido em 25/12/2026; `Last-Modified` 02/12/2026). Esta tabela é o membro `Densidade_TV_Assinatura.csv`. O site fica atrás do Cloudflare (a listagem do diretório responde 403): os endereços dos ZIPs são fixos.
+- **Origem:** `https://www.anatel.gov.br/dadosabertos/paineis_de_dados/acessos/acessos_tv_por_assinatura.zip`, um ZIP de 95 MB (94.646.801 bytes) (medido em 25/12/2026; `Last-Modified` 02/12/2026). Esta tabela é o membro `Densidade_TV_Assinatura.csv`. O site tem proteção contra robôs (a listagem do diretório responde 403): os endereços dos ZIPs são fixos.
 - **No bruto:** `acessos-tv/acessos-tv@<AAAAMMDD>.zip`; o carimbo é o `Last-Modified` da fonte. A pasta é a coleção `acessos-tv` (um ZIP, várias tabelas: `acessos-tv`, `acessos-tv-densidade`); uma versão nova do ZIP vira um arquivo novo ao lado e nada se apaga.
 - **Frescor.** `HEAD` com `ETag` (estilo IIS, `"<hex>:<hex>"`), `Last-Modified` e `Content-Length` (política `HEAD_OR_MANIFEST`): com o mesmo `ETag`, o ZIP não é baixado. A fonte responde `304` a `If-None-Match` e aceita `Range` com `If-Range`, e o download interrompido é retomado de onde parou. Com `ETag` novo, o ZIP inteiro é baixado como versão nova (a fonte regera o arquivo todo) e todas as tabelas dele são reconvertidas: o `LakeWriter` decide por `sha256` do ZIP, não por membro.
 - **Fica de fora (só no bruto):** os CSVs largos `*_Colunas.csv` (um mês por coluna, a mesma informação dos longos), os `*_Total.csv` (somas nacionais dos longos) e o PDF `Densidades.pdf` (metadados da densidade).

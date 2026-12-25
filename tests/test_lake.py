@@ -341,7 +341,7 @@ def test_membro_que_nenhuma_tabela_reconhece_vira_aviso(
 def test_zip_ilegivel_e_erro_que_cita_o_arquivo(
     tmp_path: Path, escrever_zip: BrutoEscrito
 ) -> None:
-    escrever_zip("acessos-tv", b"<html>Cloudflare</html>")
+    escrever_zip("acessos-tv", b"<html>bloqueado</html>")
 
     res = converter.convert(tmp_path / "raw", tmp_path / "lake")
 

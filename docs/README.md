@@ -24,11 +24,11 @@ O `anatel-fetcher` coleta os **painéis de dados abertos da Anatel** (acessos de
 
 - `meu_municipio.zip` (`meu_municipio/meu_municipio.zip`, 19 MB, `Last-Modified` 03/01/2026): `Meu_Municipio_Acessos.csv` (15 MB; acessos e densidade por município e serviço, em formato empilhado) e `Meu_Municipio_Cobertura.csv` (131 MB; cobertura por operadora e tecnologia, em % de moradores, domicílios e área). É o único dado de **cobertura** achado por HTTP público; não faz parte desta versão.
 - Os CSVs largos `*_Colunas.csv` (um mês por coluna, a mesma informação dos longos), os `*_Total.csv` (somas nacionais) e o PDF `Densidades.pdf`.
-- Estações, qualidade e reclamações: sem URL de arquivo conhecida; a página `dadosabertos/` e a listagem do diretório respondem 403 do Cloudflare (fora desta versão).
+- Estações, qualidade e reclamações: sem URL de arquivo conhecida; a página `dadosabertos/` e a listagem do diretório respondem 403 da proteção contra robôs (fora desta versão).
 
 ## Como a fonte publica
 
-- **Endereços:** `https://www.anatel.gov.br/dadosabertos/paineis_de_dados/acessos/acessos_{banda_larga_fixa,telefonia_movel,telefonia_fixa,tv_por_assinatura}.zip`. O site fica atrás do Cloudflare: a listagem do diretório e a página `dadosabertos/` respondem 403 (não foram contornadas), e os ZIPs respondem 200 ao `default_client()` do SDK.
+- **Endereços:** `https://www.anatel.gov.br/dadosabertos/paineis_de_dados/acessos/acessos_{banda_larga_fixa,telefonia_movel,telefonia_fixa,tv_por_assinatura}.zip`. O site tem proteção contra robôs: a listagem do diretório e a página `dadosabertos/` respondem 403 (não foram contornadas), e os ZIPs respondem 200 ao `default_client()` do SDK.
 - **HTTP (sondagem de 25/12/2026):** `HEAD` responde 200 com `ETag` (estilo IIS, `"<hex>:<hex>"`), `Last-Modified`, `Content-Length` e `Accept-Ranges: bytes`; `If-None-Match` com o `ETag` atual dá **304** (em `HEAD` e em `GET`); `Range` dá 206 e `If-Range` com `ETag` errado dá 200 (corpo inteiro); o diretório central do ZIP se lê pela cauda por `Range`, sem baixar o arquivo. Tamanhos: 1.087.144.449 B (banda larga), 3.325.563.923 B (móvel), 138.100.035 B (fixa), 94.646.801 B (TV).
 - **Cadência:** em outubro de 2026 o `Last-Modified` dos quatro ZIPs era 08/10/2026 (dados até 2026-08); em 25/12/2026 estão em 02/12 (banda larga, fixa e TV) e 08/12 (móvel), com dados até **2026-10**. Ou seja, a fonte atualiza cerca de uma vez por mês, com defasagem de um mês, e não todos os ZIPs no mesmo dia. `cadencia = monthly`.
 - **Formato:** UTF-8 **com BOM**, separador `;`, CRLF, decimal com vírgula. Textos com apóstrofo vêm entre aspas duplas (`"Santa Bárbara d'Oeste"`).

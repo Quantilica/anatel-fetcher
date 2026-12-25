@@ -65,7 +65,7 @@ def test_alias_resolve_para_o_grupo_canonico() -> None:
 
 
 def test_urls_sao_os_zips_fixos_do_painel() -> None:
-    """A listagem do diretório dá 403 (Cloudflare): os endereços são os da sondagem."""
+    """A listagem do diretório dá 403 (proteção contra robôs): endereços fixos."""
     urls = {d["id"]: d["url"].removeprefix(BASE_URL) for d in list_datasets()}
     assert urls == {
         "acessos-banda-larga": "acessos/acessos_banda_larga_fixa.zip",

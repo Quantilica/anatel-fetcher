@@ -15,7 +15,7 @@ __all__ = [
     "list_datasets",
 ]
 
-#: Painéis de dados abertos da Anatel (atrás do Cloudflare: a listagem do diretório
+#: Painéis de dados abertos da Anatel (protegidos contra robôs: a listagem do diretório
 #: responde 403, então os endereços dos ZIPs são fixos e vêm da sondagem).
 BASE_URL = "https://www.anatel.gov.br/dadosabertos/paineis_de_dados/"
 

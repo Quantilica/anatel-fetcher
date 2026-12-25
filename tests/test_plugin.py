@@ -27,7 +27,7 @@ def test_politica_de_frescor_e_head_ou_manifesto() -> None:
 
 
 def test_host_da_anatel_tem_um_download_por_vez() -> None:
-    """O site fica atrás do Cloudflare e os ZIPs chegam a 3,3 GB: nada de paralelo,
+    """O site tem proteção contra robôs e os ZIPs chegam a 3,3 GB: nada de paralelo,
     mesmo com ``--workers`` alto, e pausa do host inteiro num 429."""
     politica = fetcher.client.host_policies[ANATEL_HOST]  # type: ignore[union-attr]
     assert politica is ANATEL_HOST_POLICY

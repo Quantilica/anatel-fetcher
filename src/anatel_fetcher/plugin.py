@@ -15,7 +15,7 @@ from quantilica.core.sync import FreshnessPolicy
 from .catalog import GROUP_ALIASES, GROUPS, list_datasets
 from .storage import DataRepository
 
-#: O site fica atrás do Cloudflare e os ZIPs chegam a 3,3 GB: um download por vez, com
+#: O site tem proteção contra robôs e os ZIPs chegam a 3,3 GB: um download por vez, com
 #: espaço entre as requisições (o ``--workers`` do ``sync`` não passa disto). Sem
 #: ``deadline``: o ZIP do móvel leva horas numa linha lenta, e a retomada por ``Range``
 #: (``If-Range`` com o ``ETag``) é do cliente do core.
