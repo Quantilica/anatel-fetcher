@@ -244,6 +244,11 @@ def _spec(tabela: Tabela) -> DatasetSpec:
         members=tabela.glob,
         contract=partial(contrato, tabela.dataset_id),
         fallback=False,
+        # Dialeto fixo: aspas duplas, escapadas por aspas duplas. A detecção automática
+        # do DuckDB pode escolher ``'`` como escape e perder o apóstrofo de
+        # ``Santa Bárbara d'Oeste``; declarado, o conversor não depende dela.
+        quote='"',
+        escape='"',
     )
 
 
@@ -398,11 +403,7 @@ class AnatelLakeConverter(SpecLakeConverter):
             for nome, achado in membros:
                 try:
                     # Um membro por chamada: o CSV é lido do ZIP pelo nome exato, com a
-                    # partição do nome do membro. O dialeto é fixo (aspas duplas,
-                    # escapadas
-                    # por aspas duplas): a detecção automática do DuckDB escolhe ``'``
-                    # como
-                    # escape e come o apóstrofo de ``Santa Bárbara d'Oeste``.
+                    # partição do nome do membro e o dialeto declarado na spec.
                     escrito = writer.write_duckdb(
                         zip_path,
                         partitions=tabela.particao(achado),
@@ -413,8 +414,8 @@ class AnatelLakeConverter(SpecLakeConverter):
                         converter=f"anatel-fetcher {self.version}",
                         decimal_comma=spec.decimal_comma,
                         members=_glob_exato(nome),
-                        quote='"',
-                        escape='"',
+                        quote=spec.quote,
+                        escape=spec.escape,
                         parallel=spec.parallel,
                     )
                 except Exception as exc:  # noqa: BLE001 - um membro ruim não derruba os outros

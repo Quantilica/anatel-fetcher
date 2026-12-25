@@ -396,3 +396,12 @@ def test_spec_base_nao_particiona_por_arquivo() -> None:
     """A partição vem do membro: pedir à spec a partição do arquivo é erro claro."""
     with pytest.raises(ValueError, match="vem do membro"):
         SPECS["acessos-movel"].partitions_from(Path("acessos-movel@20261202.zip"))
+
+
+def test_dialeto_de_aspas_declarado_na_spec() -> None:
+    """Todo dataset declara aspas duplas escapadas por aspas duplas.
+
+    Sem isso a detecção do DuckDB pode escolher ``'`` como escape e o analytics
+    (0.26 em diante) recusa a conversão com ``LakeError``.
+    """
+    assert {(s.quote, s.escape) for s in SPECS.values()} == {('"', '"')}

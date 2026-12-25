@@ -34,12 +34,11 @@ dependencies = [
 analysis = [
     # 1.37.0: é o piso do próprio quantilica-analytics; declarar menos seria piso falso.
     "polars>=1.37.0",
-    # 0.25.1: a 0.25.0 trouxe quantilica.analytics.lake_comum (o contrato empacotado e
-    # one_line do kit do fetcher), mas reexportava DatasetSpec e SpecLakeConverter de
-    # quantilica.analytics.lake sem marcá-los, e o pyright do pacote gerado reprovava o
-    # import do lake.py; a 0.25.1 corrige. O contrato de colunas tipado
-    # (DataContract.from_toml e DatasetSpec com contract=) existe desde a 0.22.0.
-    "quantilica-analytics>=0.25.1",
+    # 0.26.0: DatasetSpec.quote e DatasetSpec.escape (o dialeto de aspas do CSV, que o
+    # lake.py declara em vez de depender da detecção do DuckDB). Antes, a 0.25.1 já
+    # marcava DatasetSpec e SpecLakeConverter como exportados (o pyright reprovava o
+    # import) e a 0.25.0 trouxe quantilica.analytics.lake_comum (contrato empacotado).
+    "quantilica-analytics>=0.26.0",
 ]
 
 [project.urls]
