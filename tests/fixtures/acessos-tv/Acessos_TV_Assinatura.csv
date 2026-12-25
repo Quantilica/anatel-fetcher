@@ -1,0 +1,15 @@
+﻿Ano;Mês;Grupo Econômico;Empresa;CNPJ;Porte da Prestadora;UF;Município;Código IBGE Município;Tecnologia;Meio de Acesso;Tipo de Pessoa;Tipo Acesso TV;Acessos
+2025;8;TELECOM AMERICAS;CLARO;09132659000176;Grande Porte;MG;Vazante;3171006;DTH;Satélite;Pessoa Física;Padrão;12
+2020;6;OI;OI;05423963000111;Grande Porte;GO;Adelândia;5200159;DTH;Satélite;;Padrão;71
+2016;6;TELECOM AMERICAS;CLARO;09132659000176;Grande Porte;MG;Ibirité;3129806;DTH;Satélite;;Padrão;3136
+2014;5;TELECOM AMERICAS;CLARO;09132659000176;Grande Porte;BA;Vereda;2933257;DTH;Satélite;;Padrão;27
+2025;2;OUTROS;Cabonnet;47082017000107;Pequeno Porte;SP;Tupã;3555000;FTTH;Fibra;Pessoa Jurídica;Padrão;44
+2026;10;TELECOM AMERICAS;CLARO;09132659000176;Grande Porte;PI;Fronteiras;2204303;DTH;Satélite;Pessoa Física;Livre Via Satélite;3
+2021;9;TELECOM AMERICAS;CLARO;09132659000176;Grande Porte;PR;Araruna;4101705;DTH;Satélite;Pessoa Física;Livre Via Satélite;1
+2012;5;OI;OI;04164616000159;Grande Porte;MG;Patos de Minas;3148004;DTH;Satélite;;Padrão;13
+2019;2;OI;OI;05423963000111;Grande Porte;PR;Santo Antônio do Paraíso;4124301;DTH;Satélite;;Padrão;10
+2022;9;OI;OI;76535764000143;Grande Porte;TO;Goianorte;1708304;DTH;Satélite;Pessoa Física;Livre Via Satélite;2
+2015;12;OI;OI;05423963000111;Grande Porte;TO;Piraquê;1717206;DTH;Satélite;;Padrão;3
+2015;12;TELECOM AMERICAS;CLARO;09132659000176;Grande Porte;PA;Brasil Novo;1501725;DTH;Satélite;;Padrão;23
+2026;10;NOSSATV;NOSSATV;04425426000148;Pequeno Porte;RO;"Espigão D'Oeste";1100098;DTH;Satélite;Pessoa Física;Padrão;4
+2026;10;NOSSATV;NOSSATV;04425426000148;Pequeno Porte;RO;"Machadinho D'Oeste";1100130;DTH;Satélite;Pessoa Física;Padrão;2

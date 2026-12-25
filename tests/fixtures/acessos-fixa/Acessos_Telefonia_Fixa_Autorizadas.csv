@@ -1,0 +1,15 @@
+﻿Ano;Mês;Grupo Econômico;Empresa;CNPJ;Porte da Prestadora;UF;Município;Código IBGE Município;Tipo de Outorga;Tipo de Pessoa;Tipo de Atendimento;Acessos
+2024;1;TELECOM AMERICAS;CLARO;40432544000147;Grande Porte;PE;Paulista;2610707;Autorização;Pessoa Física;URBANO;891
+2023;9;ALARES;ALARES;02952192000161;Pequeno Porte;RN;Canguaretama;2402204;Autorização;Pessoa Jurídica;URBANO;4
+2026;1;TELEFONICA;VIVO;02558157000162;Grande Porte;SP;Pirassununga;3539301;Autorização;Pessoa Física;URBANO;1657
+2025;10;BRASIL TECPAR;BRASIL TECPAR;07756651000155;Pequeno Porte;MT;Sinop;5107909;Autorização;Pessoa Física;URBANO;10
+2014;12;GVT;GVT;03420926000124;Pequeno Porte;SP;Piracicaba;3538709;Autorização;;;23886
+2026;1;OUTROS;INVISTA NET;08659779000163;Pequeno Porte;SP;Fernando Prestes;3515608;Autorização;Pessoa Jurídica;URBANO;78
+2024;10;OUTROS;FSM SISTEMAS DE TELECOMUNICACOES EIRELI;15106169000106;Pequeno Porte;SP;Itapecerica da Serra;3522208;Autorização;Pessoa Jurídica;URBANO;1
+2016;7;TELECOM ITALIA;TIM;02421421000111;Grande Porte;SP;Guarujá;3518701;Autorização;;;468
+2025;7;TELECOM AMERICAS;CLARO;40432544000147;Grande Porte;MS;Três Lagoas;5008305;Autorização;Pessoa Jurídica;URBANO;99
+2026;3;OI;OI;76535764000143;Grande Porte;BA;Dom Macedo Costa;2910206;Autorização;Pessoa Jurídica;RURAL;4
+2025;4;OI;OI;76535764000143;Grande Porte;BA;Piripá;2924702;Autorização;Pessoa Jurídica;RURAL;17
+2022;8;UNIFIQUE;UNIFIQUE;02255187000108;Pequeno Porte;SC;Massaranduba;4210605;Autorização;Pessoa Física;URBANO;3
+2026;10;ALGAR (CTBC TELECOM);ALGAR (CTBC TELECOM);71208516000174;Pequeno Porte;SP;"Santa Bárbara d'Oeste";3545803;Autorização;Pessoa Física;URBANO;10
+2026;10;TELEFONICA;VIVO;02558157000162;Grande Porte;SP;"Santa Bárbara d'Oeste";3545803;Autorização;Pessoa Física;URBANO;391

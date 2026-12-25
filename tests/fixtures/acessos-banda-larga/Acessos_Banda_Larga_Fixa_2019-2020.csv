@@ -1,0 +1,15 @@
+﻿Ano;Mês;Grupo Econômico;Empresa;CNPJ;Porte da Prestadora;UF;Município;Código IBGE Município;Faixa de Velocidade;Tecnologia;Meio de Acesso;Acessos
+2019;8;OI;OI;33000118000179;Grande Porte;BA;Ribeira do Pombal;2926608;512kbps a 2Mbps;Fibra;Fibra;44
+2020;3;OI;OI;05423963000111;Grande Porte;RS;Guaíba;4309308;0Kbps a 512Kbps;VSAT;Satélite;3
+2020;9;OI;OI;05423963000111;Grande Porte;SC;Joinville;4209102;> 34Mbps;Fibra;Fibra;4306
+2020;11;OUTROS;C. H. MALUZA & CIA LTDA;10934485000144;Pequeno Porte;PR;Santa Mariana;4123907;0Kbps a 512Kbps;ETHERNET;Cabo Metálico;9
+2019;7;OI;OI;33000118000179;Grande Porte;PE;Palmeirina;2610103;> 34Mbps;Fibra;Fibra;2
+2019;1;TELECOM AMERICAS;CLARO;40432544000147;Grande Porte;MG;Santa Bárbara do Monte Verde;3157278;0Kbps a 512Kbps;VSAT;Satélite;1
+2019;3;TELECOM AMERICAS;CLARO;40432544000147;Grande Porte;MG;Mato Verde;3141009;512kbps a 2Mbps;xDSL;Cabo Metálico;1
+2019;5;OUTROS;HUGHES TELECOMUNICACOES DO BRASIL LTDA;05206385000161;Pequeno Porte;SP;Marília;3529005;0Kbps a 512Kbps;VSAT;Satélite;5
+2019;12;OI;OI;33000118000179;Grande Porte;MG;Monsenhor Paulo;3142601;0Kbps a 512Kbps;xDSL;Cabo Metálico;8
+2019;12;OI;OI;33000118000179;Grande Porte;MG;Liberdade;3138500;0Kbps a 512Kbps;Fibra;Fibra;3
+2020;10;OUTROS;Companhia Itabirana de Telecomunicacoes Ltda;05684180000191;Pequeno Porte;MG;São Domingos do Prata;3161007;12Mbps a 34Mbps;Fibra;Fibra;72
+2019;2;OI;OI;33000118000179;Grande Porte;PI;Porto;2208502;> 34Mbps;FWA;Rádio;1
+2020;12;OUTROS;HUGHES TELECOMUNICACOES DO BRASIL LTDA;05206385000161;Pequeno Porte;SP;"Palmeira d'Oeste";3535200;0Kbps a 512Kbps;VSAT;Satélite;1
+2020;12;OUTROS;HUGHES TELECOMUNICACOES DO BRASIL LTDA;05206385000161;Pequeno Porte;SP;"Santa Clara d'Oeste";3546108;2Mbps a 12Mbps;VSAT;Satélite;1

@@ -1,0 +1,15 @@
+﻿Ano;Mês;Grupo Econômico;Empresa;CNPJ;Porte da Prestadora;UF;Município;Código IBGE Município;Código Nacional;Código Nacional (Chip);Modalidade de Cobrança;Tecnologia;Tecnologia Geração;Tipo de Pessoa;Tipo de Produto;Acessos
+2019;6;TELECOM ITALIA;TIM;02421421000111;Grande Porte;PI;Uruçuí;2211209;89;89;Pós-pago;WCDMA;3G;Pessoa Jurídica;VOZ+DADOS;5
+2019;5;TELECOM ITALIA;TIM;02421421000111;Grande Porte;SP;Alumínio;3501152;11;99;Pré-pago;GSM;2G;Pessoa Física;VOZ+DADOS;6
+2019;4;OI;OI;05423963000111;Grande Porte;RS;São Luiz Gonzaga;4318903;55;85;Pré-pago;WCDMA;3G;Pessoa Física;VOZ;1
+2019;6;TELECOM ITALIA;TIM;02421421000111;Grande Porte;MG;Planura;3151602;34;18;Pré-pago;WCDMA;3G;Pessoa Física;VOZ+DADOS;1
+2019;2;OI;OI;05423963000111;Grande Porte;RS;Vacaria;4322509;54;51;Pós-pago;GSM;2G;Pessoa Jurídica;M2M_PADRAO;4
+2019;6;TELECOM ITALIA;TIM;02421421000111;Grande Porte;MA;São Mateus do Maranhão;2111508;99;98;Pós-pago;LTE;4G;Pessoa Jurídica;VOZ+DADOS;4
+2019;6;TELECOM ITALIA;TIM;02421421000111;Grande Porte;RS;São Paulo das Missões;4319307;55;87;Pré-pago;WCDMA;3G;Pessoa Física;VOZ+DADOS;10
+2019;5;OI;OI;05423963000111;Grande Porte;MG;Uberaba;3170107;34;43;Pós-pago;LTE;4G;Pessoa Jurídica;VOZ;1
+2019;6;OI;OI;05423963000111;Grande Porte;AC;Rio Branco;1200401;68;71;Pós-pago;WCDMA;3G;Pessoa Jurídica;VOZ;1
+2019;1;OI;OI;05423963000111;Grande Porte;PB;Cabedelo;2503209;83;62;Pós-pago;GSM;2G;Pessoa Física;VOZ;1
+2019;4;TELECOM ITALIA;TIM;02421421000111;Grande Porte;RS;Canguçu;4304507;53;19;Pré-pago;WCDMA;3G;Pessoa Física;VOZ+DADOS;2
+2019;3;TELECOM AMERICAS;CLARO;40432544000147;Grande Porte;RJ;Seropédica;3305554;21;21;Pré-pago;WCDMA;3G;Pessoa Física;DADOS;3533
+2019;6;TELECOM AMERICAS;CLARO;40432544000147;Grande Porte;SP;"Santa Bárbara d'Oeste";3545803;19;19;Pós-pago;GSM;2G;Pessoa Jurídica;VOZ;8
+2019;6;TELECOM AMERICAS;CLARO;40432544000147;Grande Porte;PR;"Itapejara d'Oeste";4111209;46;46;Pré-pago;GSM;2G;Pessoa Física;VOZ;52

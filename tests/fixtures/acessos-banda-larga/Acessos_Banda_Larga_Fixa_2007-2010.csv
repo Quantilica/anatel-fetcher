@@ -1,0 +1,15 @@
+﻿Ano;Mês;Grupo Econômico;Empresa;CNPJ;Porte da Prestadora;UF;Município;Código IBGE Município;Faixa de Velocidade;Tecnologia;Meio de Acesso;Acessos
+2009;6;TELECOM AMERICAS;CLARO;33530486000129;Grande Porte;SP;São José dos Campos;3549904;512kbps a 2Mbps;FWA;Rádio;7
+2007;9;BT;BT;33179565000137;Pequeno Porte;BA;Caém;2905107;64Kbps a 512Kbps;SAT;Satélite;1
+2010;6;OI;OI;76535764000143;Grande Porte;SC;Xaxim;4219705;0Kbps a 64Kbps;Outra;Outra;13
+2009;12;OI;OI;76535764000143;Grande Porte;RS;Sapucaia do Sul;4320008;64Kbps a 512Kbps;Outra;Outra;69
+2010;3;BT;BT;33179565000137;Pequeno Porte;SP;Votorantim;3557006;64Kbps a 512Kbps;xDSL;Cabo Metálico;2
+2007;6;OI;OI;76535764000143;Grande Porte;PR;Ivatuba;4111605;64Kbps a 512Kbps;xDSL;Cabo Metálico;45
+2008;3;BT;BT;33179565000137;Pequeno Porte;RS;Cacequi;4302907;0Kbps a 64Kbps;SAT;Satélite;1
+2007;3;OI;OI;33000118000179;Grande Porte;CE;Itaitinga;2306256;0Kbps a 64Kbps;Outra;Outra;6
+2007;9;OI;OI;33000118000179;Grande Porte;MG;Fortuna de Minas;3126406;512kbps a 2Mbps;Outra;Outra;1
+2009;9;OI;OI;33000118000179;Grande Porte;CE;Ipueiras;2305902;0Kbps a 64Kbps;Outra;Outra;8
+2010;3;GVT;GVT;03420926000124;Pequeno Porte;SC;Brusque;4202909;512kbps a 2Mbps;xDSL;Cabo Metálico;142
+2010;12;TELECOM AMERICAS;CLARO;33530486000129;Grande Porte;RJ;Iguaba Grande;3301876;64Kbps a 512Kbps;FWA;Rádio;1
+2010;12;OI;OI;76535764000143;Grande Porte;TO;"Pau D'Arco";1716307;64Kbps a 512Kbps;xDSL;Cabo Metálico;7
+2010;12;OI;OI;76535764000143;Grande Porte;RO;"São Felipe D'Oeste";1101484;64Kbps a 512Kbps;xDSL;Cabo Metálico;11
