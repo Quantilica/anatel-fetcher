@@ -64,7 +64,7 @@ Acessos em operação (chips ativos) de **telefonia móvel** (Serviço Móvel Pe
 
 - Uma linha por combinação de prestadora (CNPJ), município, DDD do terminal e do chip, modalidade de cobrança, tecnologia, tipo de pessoa e tipo de produto, com os acessos do mês.
 - **Membros semestrais.** Um CSV por semestre desde 2019 (`2019_1S` a `2026_2S`), de 0,6 a 1,8 GB cada; cada membro vira uma partição `ano=<ano>/semestre=S1|S2`. O ZIP de 08/12/2026 tem 16 membros semestrais e vai até 2026-10.
-- Cobertura medida na conversão real de `2019_1S` (único semestre convertido no ensaio de 25/12/2026): 5.267.981 linhas, meses 1 a 6. As demais partições seguem o mesmo layout (17 colunas na fonte, conferido no cabeçalho de `2026_2S`).
+- Cobertura medida na conversão real de `2019_1S` (único semestre convertido na verificação de 25/12/2026): 5.267.981 linhas, meses 1 a 6. As demais partições seguem o mesmo layout (17 colunas na fonte, conferido no cabeçalho de `2026_2S`).
 
 ## Variáveis
 

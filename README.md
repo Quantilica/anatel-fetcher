@@ -68,7 +68,7 @@ A Anatel publica, nos [painéis de dados abertos](https://www.anatel.gov.br/dado
 | `acessos-fixa` | 138 MB | `acessos-fixa-autorizadas`, `acessos-fixa-concessionarias`, `acessos-fixa-densidade` |
 | `acessos-tv` | 95 MB | `acessos-tv`, `acessos-tv-densidade` |
 
-O `convert` lê cada ZIP **membro a membro** (o CSV de um biênio, ano ou semestre) e deixa de fora os CSVs largos (`*_Colunas.csv`), os totais nacionais (`*_Total.csv`) e o PDF de metodologia. Fica para a R2: `meu_municipio.zip` (acessos e cobertura por município, achado na sondagem de 25/12/2026) e os painéis de estações, qualidade e reclamações, sem URL de arquivo conhecida (a página `dadosabertos/` e a listagem do diretório respondem 403 do Cloudflare).
+O `convert` lê cada ZIP **membro a membro** (o CSV de um biênio, ano ou semestre) e deixa de fora os CSVs largos (`*_Colunas.csv`), os totais nacionais (`*_Total.csv`) e o PDF de metodologia. Ficam de fora, por ora: `meu_municipio.zip` (acessos e cobertura por município, achado na sondagem de 25/12/2026) e os painéis de estações, qualidade e reclamações, sem URL de arquivo conhecida (a página `dadosabertos/` e a listagem do diretório respondem 403 do Cloudflare).
 
 ## Estrutura do pacote
 
