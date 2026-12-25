@@ -1,0 +1,19 @@
+_commit: v0.3.1-7-g9dd5a91
+_src_path: https://github.com/Quantilica/fetcher-template.git
+author_email: daniel@dkko.me
+author_name: Komesu, D.K.
+cadencia: monthly
+description: Coletor e conversor Lake Hive dos dados abertos da Anatel (acessos de
+  telecomunicações por município)
+domain: anatel
+dominio: telecomunicacoes
+has_lake: true
+homepage: https://www.anatel.gov.br/dadosabertos/
+licenca: Sem licença declarada; dados públicos pela Lei 12.527/2011 (LAI) e Decreto
+  8.777/2016
+orgao: Agência Nacional de Telecomunicações (Anatel)
+package_name: anatel-fetcher
+package_slug: anatel_fetcher
+protocol: http
+source_id: anatel
+source_name: Agência Nacional de Telecomunicações
