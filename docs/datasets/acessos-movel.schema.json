@@ -1,0 +1,108 @@
+{
+  "fonte": "anatel",
+  "dataset": "acessos-movel",
+  "gerado_em": "2026-12-25T04:44:51+00:00",
+  "particoes": [
+    "ano",
+    "semestre"
+  ],
+  "colunas": [
+    {
+      "nome": "mes",
+      "tipos": [
+        "int32"
+      ]
+    },
+    {
+      "nome": "grupo_economico",
+      "tipos": [
+        "string"
+      ]
+    },
+    {
+      "nome": "nome_empresa",
+      "tipos": [
+        "string"
+      ]
+    },
+    {
+      "nome": "cnpj",
+      "tipos": [
+        "string"
+      ]
+    },
+    {
+      "nome": "porte_prestadora",
+      "tipos": [
+        "string"
+      ]
+    },
+    {
+      "nome": "sigla_uf",
+      "tipos": [
+        "string"
+      ]
+    },
+    {
+      "nome": "nome_municipio",
+      "tipos": [
+        "string"
+      ]
+    },
+    {
+      "nome": "codigo_municipio_ibge",
+      "tipos": [
+        "string"
+      ]
+    },
+    {
+      "nome": "codigo_nacional",
+      "tipos": [
+        "string"
+      ]
+    },
+    {
+      "nome": "codigo_nacional_chip",
+      "tipos": [
+        "string"
+      ]
+    },
+    {
+      "nome": "modalidade_cobranca",
+      "tipos": [
+        "string"
+      ]
+    },
+    {
+      "nome": "tecnologia",
+      "tipos": [
+        "string"
+      ]
+    },
+    {
+      "nome": "geracao_tecnologia",
+      "tipos": [
+        "string"
+      ]
+    },
+    {
+      "nome": "tipo_pessoa",
+      "tipos": [
+        "string"
+      ]
+    },
+    {
+      "nome": "tipo_produto",
+      "tipos": [
+        "string"
+      ]
+    },
+    {
+      "nome": "quantidade_acessos",
+      "tipos": [
+        "int32"
+      ]
+    }
+  ],
+  "arquivos": 1
+}

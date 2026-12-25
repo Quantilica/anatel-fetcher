@@ -1,0 +1,75 @@
+{
+  "fonte": "anatel",
+  "dataset": "acessos-movel-historico-modalidade",
+  "gerado_em": "2026-12-25T04:44:51+00:00",
+  "particoes": [],
+  "colunas": [
+    {
+      "nome": "ano",
+      "tipos": [
+        "int32"
+      ]
+    },
+    {
+      "nome": "mes",
+      "tipos": [
+        "int32"
+      ]
+    },
+    {
+      "nome": "grupo_economico",
+      "tipos": [
+        "string"
+      ]
+    },
+    {
+      "nome": "nome_empresa",
+      "tipos": [
+        "string"
+      ]
+    },
+    {
+      "nome": "cnpj",
+      "tipos": [
+        "string"
+      ]
+    },
+    {
+      "nome": "porte_prestadora",
+      "tipos": [
+        "string"
+      ]
+    },
+    {
+      "nome": "sigla_uf",
+      "tipos": [
+        "string"
+      ]
+    },
+    {
+      "nome": "regiao_pgo",
+      "tipos": [
+        "string"
+      ]
+    },
+    {
+      "nome": "codigo_nacional",
+      "tipos": [
+        "string"
+      ]
+    },
+    {
+      "nome": "modalidade_cobranca",
+      "tipos": [
+        "string"
+      ]
+    },
+    {
+      "nome": "quantidade_acessos",
+      "tipos": [
+        "int32"
+      ]
+    }
+  ],
+  "arquivos": 1
+}

@@ -1,0 +1,93 @@
+{
+  "fonte": "anatel",
+  "dataset": "acessos-fixa-concessionarias",
+  "gerado_em": "2026-12-25T04:44:51+00:00",
+  "particoes": [],
+  "colunas": [
+    {
+      "nome": "ano",
+      "tipos": [
+        "int32"
+      ]
+    },
+    {
+      "nome": "mes",
+      "tipos": [
+        "int32"
+      ]
+    },
+    {
+      "nome": "grupo_economico",
+      "tipos": [
+        "string"
+      ]
+    },
+    {
+      "nome": "nome_empresa",
+      "tipos": [
+        "string"
+      ]
+    },
+    {
+      "nome": "cnpj",
+      "tipos": [
+        "string"
+      ]
+    },
+    {
+      "nome": "porte_prestadora",
+      "tipos": [
+        "string"
+      ]
+    },
+    {
+      "nome": "sigla_uf",
+      "tipos": [
+        "string"
+      ]
+    },
+    {
+      "nome": "nome_municipio",
+      "tipos": [
+        "string"
+      ]
+    },
+    {
+      "nome": "codigo_municipio_ibge",
+      "tipos": [
+        "string"
+      ]
+    },
+    {
+      "nome": "tipo_outorga",
+      "tipos": [
+        "string"
+      ]
+    },
+    {
+      "nome": "tipo_acesso",
+      "tipos": [
+        "string"
+      ]
+    },
+    {
+      "nome": "tipo_pessoa",
+      "tipos": [
+        "string"
+      ]
+    },
+    {
+      "nome": "tipo_atendimento",
+      "tipos": [
+        "string"
+      ]
+    },
+    {
+      "nome": "quantidade_acessos",
+      "tipos": [
+        "int32"
+      ]
+    }
+  ],
+  "arquivos": 1
+}

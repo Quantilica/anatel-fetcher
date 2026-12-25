@@ -1,0 +1,51 @@
+{
+  "fonte": "anatel",
+  "dataset": "acessos-banda-larga-densidade",
+  "gerado_em": "2026-12-25T04:44:51+00:00",
+  "particoes": [],
+  "colunas": [
+    {
+      "nome": "ano",
+      "tipos": [
+        "int32"
+      ]
+    },
+    {
+      "nome": "mes",
+      "tipos": [
+        "int32"
+      ]
+    },
+    {
+      "nome": "sigla_uf",
+      "tipos": [
+        "string"
+      ]
+    },
+    {
+      "nome": "nome_municipio",
+      "tipos": [
+        "string"
+      ]
+    },
+    {
+      "nome": "codigo_municipio_ibge",
+      "tipos": [
+        "string"
+      ]
+    },
+    {
+      "nome": "densidade",
+      "tipos": [
+        "double"
+      ]
+    },
+    {
+      "nome": "nivel_geografico",
+      "tipos": [
+        "string"
+      ]
+    }
+  ],
+  "arquivos": 1
+}
