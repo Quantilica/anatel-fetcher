@@ -1,0 +1,68 @@
+# Contrato de colunas do dataset anatel/acessos-movel-densidade: Densidade de telefonia móvel (acessos por 100 habitantes) no Brasil, nas UFs e nos municípios (`Densidade_Telefonia_Movel.csv`).
+# Lido por anatel_fetcher.lake.contrato(); descreve o CSV do ZIP do painel de dados abertos da Anatel
+# (UTF-8 com BOM, ponto e vírgula, CRLF, vírgula decimal) e o Parquet tipado que o conversor grava.
+# Rascunhado com `quantilica lake propor-contrato` sobre o Parquet sem contrato de uma conversão real
+# (ZIPs de 02/12/2026) e revisado coluna a coluna: nomes, tipos, unidades e descrições à mão.
+# colunas_extras = "erro": uma coluna nova da fonte derruba a conversão em vez de sumir.
+
+[dataset]
+id = "acessos-movel-densidade"
+contract_version = 2
+colunas_extras = "erro"
+
+[[coluna]]
+nome = "ano"
+nome_na_fonte = ["Ano"]
+tipo = "int32"
+unidade = "ano"
+obrigatoria = true
+chave_cruzamento = true
+descricao = "Ano de referência do dado (quatro dígitos)."
+
+[[coluna]]
+nome = "mes"
+nome_na_fonte = ["Mês"]
+tipo = "int32"
+unidade = "mês"
+obrigatoria = true
+chave_cruzamento = true
+descricao = "Mês de referência, de 1 a 12."
+
+[[coluna]]
+nome = "sigla_uf"
+nome_na_fonte = ["UF"]
+tipo = "string"
+limpeza = "aparar"
+chave_cruzamento = true
+descricao = "Sigla da unidade da federação (`Brasil` no nível nacional). Vazia nas linhas sem registro."
+
+[[coluna]]
+nome = "nome_municipio"
+nome_na_fonte = ["Município"]
+tipo = "string"
+limpeza = "aparar"
+descricao = "Nome do município; a sigla da UF no nível `UF` e `Brasil` no nível nacional. Vazio nas linhas sem registro."
+
+[[coluna]]
+nome = "codigo_municipio_ibge"
+nome_na_fonte = ["Código IBGE"]
+tipo = "string"
+limpeza = "aparar"
+chave_cruzamento = true
+descricao = "Código IBGE do município (7 dígitos, texto) no nível `Municipio`; no nível `UF`, o código da UF seguido de `00000` (por exemplo `1200000`); `0000000` no nível `Brasil`. Vazio nas linhas sem registro."
+
+[[coluna]]
+nome = "densidade"
+nome_na_fonte = ["Densidade"]
+tipo = "float64"
+separador_decimal = ","
+unidade = "acessos por 100 habitantes"
+descricao = "Densidade do serviço no mês e no nível geográfico da linha, em acessos por 100 habitantes (a fonte usa vírgula decimal). Vazia nas linhas sem registro."
+
+[[coluna]]
+nome = "nivel_geografico"
+nome_na_fonte = ["Nível Geográfico Densidade"]
+tipo = "string"
+limpeza = "aparar"
+chave_cruzamento = true
+descricao = "Nível geográfico da linha: `Brasil`, `UF` (o nome do município repete a sigla da UF) ou `Municipio`."

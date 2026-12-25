@@ -1,0 +1,108 @@
+# Contrato de colunas do dataset anatel/acessos-movel-historico-tecnologia: Acessos de telefonia móvel de 2005 a 2018 por região do PGO e código nacional, por tecnologia (`Acessos_Telefonia_Movel_2005-2018_Tecnologia.csv`).
+# Lido por anatel_fetcher.lake.contrato(); descreve o CSV do ZIP do painel de dados abertos da Anatel
+# (UTF-8 com BOM, ponto e vírgula, CRLF, vírgula decimal) e o Parquet tipado que o conversor grava.
+# Rascunhado com `quantilica lake propor-contrato` sobre o Parquet sem contrato de uma conversão real
+# (ZIPs de 02/12/2026) e revisado coluna a coluna: nomes, tipos, unidades e descrições à mão.
+# colunas_extras = "erro": uma coluna nova da fonte derruba a conversão em vez de sumir.
+
+[dataset]
+id = "acessos-movel-historico-tecnologia"
+contract_version = 2
+colunas_extras = "erro"
+
+[[coluna]]
+nome = "ano"
+nome_na_fonte = ["Ano"]
+tipo = "int32"
+unidade = "ano"
+obrigatoria = true
+chave_cruzamento = true
+descricao = "Ano de referência do acesso (quatro dígitos)."
+
+[[coluna]]
+nome = "mes"
+nome_na_fonte = ["Mês"]
+tipo = "int32"
+unidade = "mês"
+obrigatoria = true
+chave_cruzamento = true
+descricao = "Mês de referência, de 1 a 12."
+
+[[coluna]]
+nome = "grupo_economico"
+nome_na_fonte = ["Grupo Econômico"]
+tipo = "string"
+limpeza = "aparar"
+chave_cruzamento = true
+descricao = "Grupo econômico da prestadora, como a fonte o rotula (por exemplo `TELEFÔNICA`, `OI`; `OUTROS` quando a prestadora não tem grupo próprio na classificação). Nulo quando a fonte não informa."
+
+[[coluna]]
+nome = "nome_empresa"
+nome_na_fonte = ["Empresa"]
+tipo = "string"
+limpeza = "aparar"
+chave_cruzamento = true
+descricao = "Nome da prestadora (empresa) que informou o acesso."
+
+[[coluna]]
+nome = "cnpj"
+nome_na_fonte = ["CNPJ"]
+tipo = "string"
+limpeza = "aparar"
+chave_cruzamento = true
+descricao = "CNPJ da prestadora, 14 dígitos sem máscara, como texto (com os zeros à esquerda)."
+
+[[coluna]]
+nome = "porte_prestadora"
+nome_na_fonte = ["Porte da Prestadora"]
+tipo = "string"
+limpeza = "aparar"
+descricao = "Porte da prestadora segundo a Anatel (`Grande Porte` ou `Pequeno Porte`)."
+
+[[coluna]]
+nome = "sigla_uf"
+nome_na_fonte = ["UF"]
+tipo = "string"
+limpeza = "aparar"
+chave_cruzamento = true
+descricao = "Sigla da unidade da federação do acesso (duas letras)."
+
+[[coluna]]
+nome = "regiao_pgo"
+nome_na_fonte = ["Região PGO"]
+tipo = "string"
+limpeza = "aparar"
+chave_cruzamento = true
+descricao = "Região do Plano Geral de Outorgas (1, 2 ou 3) da UF e do código nacional; o histórico de 2005 a 2018 não traz município."
+
+[[coluna]]
+nome = "codigo_nacional"
+nome_na_fonte = ["Código Nacional"]
+tipo = "string"
+limpeza = "aparar"
+chave_cruzamento = true
+descricao = "Código nacional (DDD) do terminal."
+
+[[coluna]]
+nome = "tecnologia"
+nome_na_fonte = ["Tecnologia"]
+tipo = "string"
+limpeza = "aparar"
+chave_cruzamento = true
+descricao = "Tecnologia ou classe do acesso móvel (`WCDMA`, `GSM`, `LTE`, `M2M Padrão`, `Dados Banda Larga` e outras; os rótulos mudaram ao longo dos anos)."
+
+[[coluna]]
+nome = "geracao_tecnologia"
+nome_na_fonte = ["Tecnologia Geração"]
+tipo = "string"
+limpeza = "aparar"
+chave_cruzamento = true
+descricao = "Geração da tecnologia (`1G` a `4G`, e `M2M` para os acessos de máquina a máquina)."
+
+[[coluna]]
+nome = "quantidade_acessos"
+nome_na_fonte = ["Acessos"]
+tipo = "int32"
+unidade = "acessos"
+obrigatoria = true
+descricao = "Quantidade de acessos (linhas, assinaturas ou terminais em serviço) da combinação de colunas da linha no mês."

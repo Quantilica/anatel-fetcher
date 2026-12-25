@@ -1,0 +1,148 @@
+# Contrato de colunas do dataset anatel/acessos-movel: Acessos de telefonia móvel por município e prestadora desde 2019 (`Acessos_Telefonia_Movel_<ano>_<semestre>S.csv`).
+# Lido por anatel_fetcher.lake.contrato(); descreve o CSV do ZIP do painel de dados abertos da Anatel
+# (UTF-8 com BOM, ponto e vírgula, CRLF, vírgula decimal) e o Parquet tipado que o conversor grava.
+# Rascunhado com `quantilica lake propor-contrato` sobre o Parquet sem contrato de uma conversão real
+# (ZIPs de 02/12/2026) e revisado coluna a coluna: nomes, tipos, unidades e descrições à mão.
+# colunas_extras = "erro": uma coluna nova da fonte derruba a conversão em vez de sumir.
+# A partição (ano, semestre) vem do nome do membro do ZIP e não é coluna do Parquet.
+
+[dataset]
+id = "acessos-movel"
+contract_version = 2
+colunas_extras = "erro"
+
+[[coluna]]
+nome = "ano"
+nome_na_fonte = ["Ano"]
+tipo = "int32"
+unidade = "ano"
+obrigatoria = true
+chave_cruzamento = true
+descricao = "Ano de referência do acesso (quatro dígitos)."
+
+[[coluna]]
+nome = "mes"
+nome_na_fonte = ["Mês"]
+tipo = "int32"
+unidade = "mês"
+obrigatoria = true
+chave_cruzamento = true
+descricao = "Mês de referência, de 1 a 12."
+
+[[coluna]]
+nome = "grupo_economico"
+nome_na_fonte = ["Grupo Econômico"]
+tipo = "string"
+limpeza = "aparar"
+chave_cruzamento = true
+descricao = "Grupo econômico da prestadora, como a fonte o rotula (por exemplo `TELEFÔNICA`, `OI`; `OUTROS` quando a prestadora não tem grupo próprio na classificação). Nulo quando a fonte não informa."
+
+[[coluna]]
+nome = "nome_empresa"
+nome_na_fonte = ["Empresa"]
+tipo = "string"
+limpeza = "aparar"
+chave_cruzamento = true
+descricao = "Nome da prestadora (empresa) que informou o acesso."
+
+[[coluna]]
+nome = "cnpj"
+nome_na_fonte = ["CNPJ"]
+tipo = "string"
+limpeza = "aparar"
+chave_cruzamento = true
+descricao = "CNPJ da prestadora, 14 dígitos sem máscara, como texto (com os zeros à esquerda)."
+
+[[coluna]]
+nome = "porte_prestadora"
+nome_na_fonte = ["Porte da Prestadora"]
+tipo = "string"
+limpeza = "aparar"
+descricao = "Porte da prestadora segundo a Anatel (`Grande Porte` ou `Pequeno Porte`)."
+
+[[coluna]]
+nome = "sigla_uf"
+nome_na_fonte = ["UF"]
+tipo = "string"
+limpeza = "aparar"
+chave_cruzamento = true
+descricao = "Sigla da unidade da federação do acesso (duas letras)."
+
+[[coluna]]
+nome = "nome_municipio"
+nome_na_fonte = ["Município"]
+tipo = "string"
+limpeza = "aparar"
+descricao = "Nome do município como a Anatel o publica (sem a sigla da UF)."
+
+[[coluna]]
+nome = "codigo_municipio_ibge"
+nome_na_fonte = ["Código IBGE Município"]
+tipo = "string"
+limpeza = "aparar"
+chave_cruzamento = true
+descricao = "Código do município no IBGE, 7 dígitos (inclui o dígito verificador), como texto."
+
+[[coluna]]
+nome = "codigo_nacional"
+nome_na_fonte = ["Código Nacional"]
+tipo = "string"
+limpeza = "aparar"
+chave_cruzamento = true
+descricao = "Código nacional (DDD) do terminal."
+
+[[coluna]]
+nome = "codigo_nacional_chip"
+nome_na_fonte = ["Código Nacional (Chip)"]
+tipo = "string"
+limpeza = "aparar"
+chave_cruzamento = true
+descricao = "Código nacional (DDD) em que o chip foi habilitado."
+
+[[coluna]]
+nome = "modalidade_cobranca"
+nome_na_fonte = ["Modalidade de Cobrança"]
+tipo = "string"
+limpeza = "aparar"
+chave_cruzamento = true
+descricao = "Modalidade de cobrança (`Pré-pago` ou `Pós-pago`)."
+
+[[coluna]]
+nome = "tecnologia"
+nome_na_fonte = ["Tecnologia"]
+tipo = "string"
+limpeza = "aparar"
+chave_cruzamento = true
+descricao = "Tecnologia de rede do acesso móvel (`LTE`, `GSM`, `WCDMA` e `CDMA IS 95`)."
+
+[[coluna]]
+nome = "geracao_tecnologia"
+nome_na_fonte = ["Tecnologia Geração"]
+tipo = "string"
+limpeza = "aparar"
+chave_cruzamento = true
+descricao = "Geração da tecnologia (`2G`, `3G` ou `4G`)."
+
+[[coluna]]
+nome = "tipo_pessoa"
+nome_na_fonte = ["Tipo de Pessoa"]
+tipo = "string"
+limpeza = "aparar"
+chave_cruzamento = true
+descricao = "Tipo de pessoa do assinante (`Pessoa Física` ou `Pessoa Jurídica`)."
+
+[[coluna]]
+nome = "tipo_produto"
+nome_na_fonte = ["Tipo de Produto"]
+tipo = "string"
+limpeza = "aparar"
+chave_cruzamento = true
+descricao = "Tipo de produto (`VOZ+DADOS`, `VOZ`, `DADOS`, `M2M_PADRAO`, `M2M_ESPECIAL`, `OCIOSO` e outros)."
+
+[[coluna]]
+nome = "quantidade_acessos"
+nome_na_fonte = ["Acessos"]
+tipo = "int32"
+unidade = "acessos"
+obrigatoria = true
+descricao = "Quantidade de acessos (linhas, assinaturas ou terminais em serviço) da combinação de colunas da linha no mês."

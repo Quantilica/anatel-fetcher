@@ -1,0 +1,123 @@
+# Contrato de colunas do dataset anatel/acessos-tv: Acessos de TV por assinatura por município e prestadora (`Acessos_TV_Assinatura.csv`).
+# Lido por anatel_fetcher.lake.contrato(); descreve o CSV do ZIP do painel de dados abertos da Anatel
+# (UTF-8 com BOM, ponto e vírgula, CRLF, vírgula decimal) e o Parquet tipado que o conversor grava.
+# Rascunhado com `quantilica lake propor-contrato` sobre o Parquet sem contrato de uma conversão real
+# (ZIPs de 02/12/2026) e revisado coluna a coluna: nomes, tipos, unidades e descrições à mão.
+# colunas_extras = "erro": uma coluna nova da fonte derruba a conversão em vez de sumir.
+
+[dataset]
+id = "acessos-tv"
+contract_version = 2
+colunas_extras = "erro"
+
+[[coluna]]
+nome = "ano"
+nome_na_fonte = ["Ano"]
+tipo = "int32"
+unidade = "ano"
+obrigatoria = true
+chave_cruzamento = true
+descricao = "Ano de referência do acesso (quatro dígitos)."
+
+[[coluna]]
+nome = "mes"
+nome_na_fonte = ["Mês"]
+tipo = "int32"
+unidade = "mês"
+obrigatoria = true
+chave_cruzamento = true
+descricao = "Mês de referência, de 1 a 12."
+
+[[coluna]]
+nome = "grupo_economico"
+nome_na_fonte = ["Grupo Econômico"]
+tipo = "string"
+limpeza = "aparar"
+chave_cruzamento = true
+descricao = "Grupo econômico da prestadora, como a fonte o rotula (por exemplo `TELEFÔNICA`, `OI`; `OUTROS` quando a prestadora não tem grupo próprio na classificação). Nulo quando a fonte não informa."
+
+[[coluna]]
+nome = "nome_empresa"
+nome_na_fonte = ["Empresa"]
+tipo = "string"
+limpeza = "aparar"
+chave_cruzamento = true
+descricao = "Nome da prestadora (empresa) que informou o acesso."
+
+[[coluna]]
+nome = "cnpj"
+nome_na_fonte = ["CNPJ"]
+tipo = "string"
+limpeza = "aparar"
+chave_cruzamento = true
+descricao = "CNPJ da prestadora, 14 dígitos sem máscara, como texto (com os zeros à esquerda)."
+
+[[coluna]]
+nome = "porte_prestadora"
+nome_na_fonte = ["Porte da Prestadora"]
+tipo = "string"
+limpeza = "aparar"
+descricao = "Porte da prestadora segundo a Anatel (`Grande Porte` ou `Pequeno Porte`)."
+
+[[coluna]]
+nome = "sigla_uf"
+nome_na_fonte = ["UF"]
+tipo = "string"
+limpeza = "aparar"
+chave_cruzamento = true
+descricao = "Sigla da unidade da federação do acesso (duas letras)."
+
+[[coluna]]
+nome = "nome_municipio"
+nome_na_fonte = ["Município"]
+tipo = "string"
+limpeza = "aparar"
+descricao = "Nome do município como a Anatel o publica (sem a sigla da UF)."
+
+[[coluna]]
+nome = "codigo_municipio_ibge"
+nome_na_fonte = ["Código IBGE Município"]
+tipo = "string"
+limpeza = "aparar"
+chave_cruzamento = true
+descricao = "Código do município no IBGE, 7 dígitos (inclui o dígito verificador), como texto."
+
+[[coluna]]
+nome = "tecnologia"
+nome_na_fonte = ["Tecnologia"]
+tipo = "string"
+limpeza = "aparar"
+chave_cruzamento = true
+descricao = "Tecnologia de distribuição (`DTH`, `FTTH`, `HFC`, `NR`, `TVC`, `MMDS` e outras)."
+
+[[coluna]]
+nome = "meio_acesso"
+nome_na_fonte = ["Meio de Acesso"]
+tipo = "string"
+limpeza = "aparar"
+chave_cruzamento = true
+descricao = "Meio de acesso (`Satélite`, `Fibra`, `Cabo Coaxial`, `Rádio`, `Cabo Metálico`)."
+
+[[coluna]]
+nome = "tipo_pessoa"
+nome_na_fonte = ["Tipo de Pessoa"]
+tipo = "string"
+limpeza = "aparar"
+chave_cruzamento = true
+descricao = "Tipo de pessoa do assinante (`Pessoa Física`, `Pessoa Jurídica` ou `Não Informado`); nulo quando a fonte não informa."
+
+[[coluna]]
+nome = "tipo_acesso_tv"
+nome_na_fonte = ["Tipo Acesso TV"]
+tipo = "string"
+limpeza = "aparar"
+chave_cruzamento = true
+descricao = "Tipo do acesso de TV por assinatura (`Padrão` ou `Livre Via Satélite`)."
+
+[[coluna]]
+nome = "quantidade_acessos"
+nome_na_fonte = ["Acessos"]
+tipo = "int32"
+unidade = "acessos"
+obrigatoria = true
+descricao = "Quantidade de acessos (linhas, assinaturas ou terminais em serviço) da combinação de colunas da linha no mês."
